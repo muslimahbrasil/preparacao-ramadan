@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Preparação para o Ramadan · Muslimah Brasil</title>
+<meta name="theme-color" content="#FFF5E5">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Ramadan">
+<style>
+@font-face{font-family:PF;src:url(fonts/playfair.woff2) format("woff2");font-weight:400 900}
+@font-face{font-family:MS;src:url(fonts/montserrat.woff2) format("woff2");font-weight:100 900}
+:root{--g:#174631;--o:#788442;--b:#891B32;--t:#D96838;--m:#F5AA22;--c:#FFF5E5;--mu:#5f6a5f;--ln:rgba(23,70,49,.12)}
+*{box-sizing:border-box;margin:0}
+body{font:15px/1.35 MS,system-ui,sans-serif;color:#1f2a24;background:var(--c);padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+h1,h2,h3{font-family:PF,Georgia,serif;color:var(--g)}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{max-width:560px;margin:0 auto;padding:0 14px}
+.top{display:flex;align-items:center;gap:12px;padding:calc(10px + env(safe-area-inset-top)) 14px 6px;max-width:560px;margin:0 auto}
+.top img{width:58px}
+.top small{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--b);font-weight:600}
+.top h1{font-size:22px;line-height:1.05}
+.cd{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}
+.cd>div{display:flex;align-items:center;gap:9px;background:#FDEBC9;border:1px solid rgba(245,170,34,.7);border-radius:14px;padding:8px 10px}
+.cd b{font:800 26px PF,serif;color:var(--b);line-height:1}
+.cd span{font-size:11.5px;line-height:1.25;color:var(--g)}.cd span strong{display:block;font-size:12.5px}
+.count{margin-left:auto;text-align:center;background:#FDEBC9;border:1px solid rgba(245,170,34,.7);border-radius:14px;padding:6px 10px;min-width:70px}
+.count b{display:block;font:800 22px PF,serif;color:var(--b);line-height:1}
+.count span{font-size:10px;color:var(--g);font-weight:600}
+.card{background:#fff;border:1px solid var(--ln);border-radius:18px;padding:14px;margin:12px 0;box-shadow:0 2px 8px rgba(23,70,49,.06)}
+.card h2{font-size:19px;margin-bottom:2px}
+.sub{font-size:12.5px;color:var(--mu)}
+.jor{display:flex;gap:6px;margin:10px 0 2px;overflow-x:auto}
+.jor button{flex:1;min-width:38px;height:44px;border-radius:12px;background:#fff;border:1px solid var(--ln);font-weight:700;color:var(--mu);font-size:14px;position:relative}
+.jor button.done{background:#E3E6D0;color:#4f5a2a}
+.jor button.on{background:var(--m);color:var(--g);border-color:var(--m)}
+.jor i{position:absolute;left:6px;right:6px;bottom:5px;height:3px;border-radius:3px;background:rgba(23,70,49,.12);overflow:hidden}
+.jor i::after{content:"";display:block;height:100%;width:var(--p);background:var(--g)}
+.wk{display:flex;justify-content:space-between;align-items:flex-end;gap:8px}
+.wk h2{font-size:22px}
+.bar{height:8px;border-radius:8px;background:rgba(23,70,49,.1);overflow:hidden;margin-top:8px}
+.bar>div{height:100%;background:linear-gradient(90deg,var(--o),var(--g));border-radius:8px}
+.pc{font:800 20px PF,serif;color:var(--g)}
+.badge{display:inline-flex;align-items:center;gap:3px;background:var(--m);color:var(--g);border-radius:99px;padding:2px 7px 2px 5px;font-size:10px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;vertical-align:middle}
+.badge svg{width:11px;height:11px;fill:var(--g)}
+.grid{display:grid;grid-template-columns:minmax(78px,1fr) repeat(7,34px);gap:4px 2px;align-items:center;margin-top:8px;overflow-x:auto}
+.dh{text-align:center;font-size:10.5px;color:var(--mu);line-height:1.1}.dh b{display:block;color:var(--g);font-size:11.5px}
+.pn{font-weight:700;font-size:14px;line-height:1.1;padding:4px 0}.pn small{display:block;font-weight:400;font-size:11px;color:var(--mu)}
+.row-f{background:rgba(245,170,34,.14);border-radius:10px}
+.ck{width:30px;height:30px;border-radius:50%;border:2px solid var(--o);display:grid;place-items:center;margin:auto;transition:.15s;flex:none}
+.ck.on{background:var(--g);border-color:var(--g)}
+.ck.on::after{content:"";width:9px;height:15px;border:solid #fff;border-width:0 3px 3px 0;transform:translateY(-2px) rotate(45deg)}
+.legend{display:flex;gap:8px;align-items:flex-start;font-size:12px;color:var(--mu);margin-top:10px;background:var(--c);border-radius:12px;padding:8px 10px}
+.it{display:flex;align-items:center;gap:10px;padding:10px 0;border-top:1px solid var(--ln)}
+.it:first-of-type{border-top:0}
+.it b{display:block;font-size:14.5px}.it small{color:var(--mu);font-size:12.5px}
+.it .ck{margin:0 0 0 auto}
+.nights{display:flex;gap:6px;margin-top:8px}
+.nights label{display:flex;flex-direction:column;align-items:center;font-size:10.5px;color:var(--mu);gap:2px}
+.nights .ck{width:28px;height:28px}
+.lesson{background:#F9EBEC;border-color:rgba(137,27,50,.3)}
+.lesson h3{font-size:28px;color:var(--b);display:flex;align-items:center;gap:8px}
+.pill{display:inline-block;background:var(--b);color:var(--c);border-radius:99px;padding:3px 10px;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.yt{display:inline-flex;align-items:center;gap:7px;background:var(--b);color:#fff;border-radius:99px;padding:9px 16px;font-weight:700;text-decoration:none;margin-top:8px;font-size:14px}
+.reads{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.rd{display:flex;align-items:center;gap:8px;background:#FFF9EF;border:1px solid var(--ln);border-radius:12px;padding:8px}
+.rd b{font-size:13.5px;display:block}
+.rd input{width:64px;border:0;border-bottom:1px solid #b9b29c;background:none;font:inherit;font-size:13px;padding:2px 0}
+.xf{display:grid;grid-template-columns:70px 1fr 82px 40px;gap:6px;margin-top:8px}
+.xf select,.xf input{border:1px solid var(--ln);border-radius:10px;padding:9px 8px;font:inherit;font-size:13.5px;min-width:0;background:#FFFCF6;-webkit-appearance:none;appearance:none}
+.xf select{background:#FFFCF6 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%235f6a5f'/%3E%3C/svg%3E") no-repeat right 8px center/10px}
+.add{background:var(--g);color:#fff;border-radius:10px;font-size:20px;font-weight:700}
+.note{margin-top:12px}
+.note textarea{width:100%;border:1px solid var(--ln);border-radius:12px;padding:10px;font:inherit;font-size:14px;min-height:80px;resize:vertical;background:#FFFCF6}
+.note label{font-weight:700;font-size:13.5px;color:var(--g);display:block;margin-bottom:4px}
+.x{display:flex;gap:8px;align-items:center;font-size:13.5px;padding:7px 0;border-top:1px solid var(--ln)}
+.x span:first-child{color:var(--mu);width:44px}.x em{font-style:normal;color:var(--mu);margin-left:auto}
+.x button{color:var(--b);font-size:18px;padding:0 4px}
+.tabs{position:fixed;left:0;right:0;bottom:0;display:flex;background:#fff;border-top:1px solid var(--ln);padding:6px 10px calc(6px + env(safe-area-inset-bottom))}
+.tabs button{flex:1;padding:10px 4px;font-size:14px;border-radius:12px;font-weight:700;color:var(--mu)}
+.tabs button.on{background:var(--c);color:var(--g)}
+.big{display:flex;align-items:center;gap:16px}
+.ring{--p:0;width:96px;height:96px;border-radius:50%;background:conic-gradient(var(--g) calc(var(--p)*1%),rgba(23,70,49,.1) 0);display:grid;place-items:center;flex:none}
+.ring b{width:74px;height:74px;border-radius:50%;background:#fff;display:grid;place-items:center;font:800 24px PF,serif;color:var(--g)}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.tile{background:#fff;border:1px solid var(--ln);border-radius:14px;padding:10px;text-align:center}
+.tile b{display:block;font:800 24px PF,serif;color:var(--b)}.tile span{font-size:11.5px;color:var(--mu);line-height:1.2;display:block}
+.hb{display:grid;grid-template-columns:72px 1fr 44px;gap:8px;align-items:center;font-size:13px;margin-top:8px}
+.hb .bar{margin:0}.hb em{font-style:normal;text-align:right;color:var(--mu)}
+.gl{margin-top:8px;font-size:13px;background:var(--c);border-radius:12px;padding:8px 10px}
+.gl summary{font-weight:700;color:var(--g);cursor:pointer}
+.gl p{margin-top:6px;line-height:1.45}
+.cw{display:flex;gap:10px;align-items:flex-start;padding:10px;border-radius:14px;border:1px solid var(--ln);margin-top:8px;background:#fff;width:100%;text-align:left}
+.cw.on{border-color:var(--m);background:#FFF6E3}
+.cw>b{font:800 22px PF,serif;color:var(--b);min-width:26px}
+.cw small{display:block;color:var(--mu);font-size:12px}
+.cw .fx{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
+.tag{font-size:11.5px;background:rgba(120,132,66,.14);color:var(--g);border-radius:99px;padding:2px 8px;font-weight:600}
+.rt{display:grid;grid-template-columns:86px 1fr;gap:6px 10px;font-size:13.5px;margin-top:8px}.rt b{color:var(--g)}
+.foot{text-align:center;font-size:12px;color:var(--mu);margin:16px 0}
+.foot a{color:var(--g);font-weight:700;text-decoration:none}
+</style>
+</head>
+<body>
+<header class="top"><img src="logo.png" alt="Muslimah Brasil"><div><small>Preparação para o</small><h1>Ramadan</h1></div></header>
+<div class="wrap"><div class="cd" id="count"></div></div>
+<main class="wrap" id="app"></main>
+<nav class="tabs"><button data-v="semana" class="on">Semana</button><button data-v="cronograma">Cronograma</button><button data-v="progresso">Progresso</button></nav>
+<script>
+const K='mb-ramada-2027',P=['Fajr','Dhuhr','Asr','Maghrib','Isha'],
+H={Fajr:'Alvorada',Dhuhr:'Meio-dia',Asr:'Tarde',Maghrib:'Pôr do sol',Isha:'Noite'},
+F=[,['Isha'],['Isha'],['Maghrib','Isha'],['Maghrib','Isha'],['Asr','Maghrib','Isha'],['Dhuhr','Asr','Maghrib','Isha'],P],
+L=[,'Isha','Isha','Maghrib','Maghrib','Asr','Dhuhr','Fajr'],EX=[,0,0,1,1,2,2,3],
+V={Fajr:'pi0-7zkDzrY',Dhuhr:'4o_hN-twmA4',Asr:'GIpt6C85g5U',Maghrib:'IuR2a0xx8-M',Isha:'-rA7Iw7U2gU'},
+D=['Seg','Ter','Qua','Qui','Sex','Sáb','Dom'],
+M=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'],
+MOON='<svg viewBox="0 0 24 24"><path d="M15.5 3.2A9 9 0 1 0 20.8 17 7.4 7.4 0 0 1 15.5 3.2z"/></svg>',
+badge=`<span class="badge">${MOON}Foco</span>`,
+XA=['Leitura extra','Jejum voluntário','Qiyam/Tahajjud','Dhikr','Du\u2019a','Caridade','Estudo','Outra'];
+let S={};try{S=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
+S.c=S.c||{};S.d=S.d||{};S.x=S.x||[];S.n=S.n||{};
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}},
+day=(w,i)=>new Date(2026,11,21+7*(w-1)+i),
+dm=d=>String(d.getDate()).padStart(2,'0')+'/'+String(d.getMonth()+1).padStart(2,'0'),
+today=new Date();today.setHours(0,0,0,0);
+const cur=Math.min(7,Math.max(1,Math.floor((today-day(1,0))/6048e5)+1));
+let W=cur,view='semana';
+const ck=(k,c='')=>`<button class="ck ${c} ${S.c[k]?'on':''}" data-k="${k}" aria-pressed="${!!S.c[k]}" aria-label="marcar"></button>`;
+function plan(w){const k=[];F[w].forEach(p=>D.forEach((_,i)=>k.push(`s${w}_${p}_${i}`)));
+ k.push(`s${w}_jejum_seg`,`s${w}_jejum_qui`,`s${w}_aula`,`s${w}_duas`,`s${w}_kahf`,`s${w}_caridade`);
+ for(let j=0;j<=EX[w];j++)k.push(`s${w}_leit_${j}`);return k}
+const pct=w=>{const k=plan(w);return Math.round(100*k.filter(x=>S.c[x]).length/k.length)},
+list=a=>a.length>1?a.slice(0,-1).join(', ')+' e '+a.at(-1):a[0];
+function range(w){const a=day(w,0),b=day(w,6);return `${a.getDate()} ${a.getMonth()!=b.getMonth()?'de '+M[a.getMonth()]+' ':''}a ${b.getDate()} de ${M[b.getMonth()]}`}
+function countdown(){const box=(d,t,s,hoje)=>{const n=Math.round((d-today)/864e5);
+  return `<div><b>${n>0?n:'🌙'}</b><span><strong>${t}</strong>${n>1?'dias · '+s:n==1?'dia · '+s:n==0?hoje:'Ramadan Mubarak!'}</span></div>`};
+ document.getElementById('count').innerHTML=box(new Date(2027,1,7),'Primeira noite','7/2, após o pôr do sol*','É hoje, após o pôr do sol*')+box(new Date(2027,1,8),'Primeiro jejum','8/2*','É hoje!*')}
+function semana(){const w=W,ds=[...Array(7)].map((_,i)=>day(w,i)),lp=L[w];
+ let g='<div></div>'+ds.map((d,i)=>`<div class="dh"><b>${D[i]}</b>${dm(d)}</div>`).join('');
+ P.forEach(p=>{const f=F[w].includes(p);g+=`<div class="pn ${f?'row-f':''}" style="padding-left:6px">${p} ${f?badge:''}<small>${H[p]}</small></div>`+D.map((_,i)=>`<div class="${f?'row-f':''}" style="padding:3px 0">${ck(`s${w}_${p}_${i}`)}</div>`).join('')});
+ const it=(k,t,s)=>`<div class="it"><div><b>${t}</b><small>${s}</small></div>${ck(k)}</div>`;
+ let rd=`<div class="rd">${ck(`s${w}_leit_0`)}<div><b>Quarta-feira</b><small class="sub">${dm(ds[2])}</small></div></div>`;
+ for(let j=1;j<=EX[w];j++)rd+=`<div class="rd">${ck(`s${w}_leit_${j}`)}<div><b>Dia à escolha</b><input data-d="s${w}_leit_${j}" placeholder="dd/mm" inputmode="numeric" maxlength="5" value="${S.d[`s${w}_leit_${j}`]||''}"></div></div>`;
+ const xs=S.x.map((x,i)=>[x,i]).filter(([x])=>x.w==w).map(([x,i])=>`<div class="x"><span>${esc(x.dt)}</span><span>${esc(x.a)}</span><button data-del="${i}" aria-label="apagar">×</button></div>`).join('');
+ return `<div class="jor">${[1,2,3,4,5,6,7].map(i=>`<button data-w="${i}" class="${i==w?'on':i<cur?'done':''}" style="--p:${pct(i)}%">${i}<i></i></button>`).join('')}</div>
+ <div class="card"><div class="wk"><div><h2>Semana ${w} <span class="sub">de 7</span></h2><div class="sub">${range(w)}</div></div><div class="pc">${pct(w)}%</div></div><div class="bar"><div style="width:${pct(w)}%"></div></div><div class="sub" style="margin-top:6px">Metas da semana cumpridas</div></div>
+ <div class="card"><h2>Orações</h2><div class="sub">Marque cada oração que você fizer.</div><div class="grid">${g}</div>
+ <div class="legend">${badge}<span><b>Em foco: ${list(F[w])}.</b> A lua crescente marca a prática sugerida para esta semana. As demais também podem ser registradas.</span></div></div>
+ <div class="card lesson"><div class="wk"><span class="pill">Terça · ${dm(ds[1])}</span>${ck(`s${w}_aula`)}</div><div class="sub" style="margin-top:8px;font-weight:600">Aprender, praticar ou melhorar</div><h3>${lp} ${badge}</h3>
+ <a class="yt" href="https://www.youtube.com/watch?v=${V[lp]}" target="_blank" rel="noopener">▶ Assistir no YouTube</a></div>
+ <div class="card"><h2>Hábitos da semana</h2>${it(`s${w}_jejum_seg`,'Jejum voluntário','Segunda · '+dm(ds[0]))}${it(`s${w}_jejum_qui`,'Jejum voluntário','Quinta · '+dm(ds[3]))}${it(`s${w}_duas`,'Participar do Entre Du’as','Quinta · '+dm(ds[3]))}${it(`s${w}_kahf`,'Ler a Surah Al-Kahf','Sexta · '+dm(ds[4]))}${it(`s${w}_caridade`,'Caridade ou cuidado com alguém',`Fim de semana · ${dm(ds[5])} ou ${dm(ds[6])}<br>Ex.: ajudar em casa, dar atenção a alguém, doar algo.`)}
+ <div class="it" style="display:block"><b>Qiyam ou Tahajjud</b><small>Marque as noites em que se levantar</small><div class="nights">${D.map((d,i)=>`<label>${ck(`s${w}_qiyam_${i}`)}${d}</label>`).join('')}</div></div></div>
+ <div class="card"><h2>Leitura do Alcorão</h2><div class="sub">Meta: 10 minutos por dia de leitura · <b>${1+EX[w]} dia${EX[w]?'s':''} nesta semana</b></div><div class="reads">${rd}</div></div>
+ <div class="card"><h2>Registros extras</h2><div class="sub">Leitura adicional, jejum em outro dia, Tahajjud ou Qiyam… Pode registrar várias atividades no mesmo dia.</div>${QIYAM}${xs}
+ <form class="xf" id="xf" style="grid-template-columns:70px 1fr 40px"><select name="dt" required><option value="">Data</option>${ds.map((d,i)=>`<option value="${dm(d)}">${D[i]} ${dm(d)}</option>`).join('')}</select><select name="a" required><option value="">Atividade</option>${XA.map(a=>`<option>${a}</option>`).join('')}</select><button class="add" aria-label="adicionar">+</button></form></div>
+ <div class="card"><h2>Anotações</h2><div class="sub">Pensamentos, reflexões, du'as, gratidão… escreva o que quiser.</div><div class="note"><label>Semana ${w}</label><textarea placeholder="Escreva aqui suas anotações da semana…" data-n="n${w}">${esc(S.n['n'+w]||'')}</textarea></div></div>
+ <p class="foot">*Datas previstas do Ramadan: primeira noite em 7/2/2027, após o pôr do sol; primeiro jejum em 8/2. Dependem da confirmação lunar local.</p>`}
+function cronograma(){const rf=['','Quarta','Quarta','Quarta + 1 dia à escolha','Quarta + 1 dia à escolha','Quarta + 2 dias à escolha','Quarta + 2 dias à escolha','Quarta + 3 dias à escolha'];
+ return `<div class="card"><h2>Rotina de toda semana</h2><div class="rt">
+ <b>Segunda</b><span>Jejum voluntário</span><b>Terça</b><span>Vídeo: aprender, praticar ou melhorar a oração da semana</span>
+ <b>Quarta</b><span>10 minutos de leitura do Alcorão</span><b>Quinta</b><span>Jejum voluntário e Entre Du’as</span>
+ <b>Sexta</b><span>Ler a Surah Al-Kahf</span><b>Fim de semana</b><span>Uma ação de caridade ou cuidado com alguém</span>
+ <b>Qualquer noite</b><span>Qiyam ou Tahajjud, se puder</span></div></div>
+ <div class="card"><h2>Semana a semana</h2><div class="sub">A cada semana, um passo a mais. Toque numa semana para abrir.</div>
+ ${[1,2,3,4,5,6,7].map(w=>{const d=i=>dm(day(w,i));return `<button class="cw ${w==cur?'on':''}" data-w="${w}" data-go="1"><b>${w}</b><div><strong>${range(w)}</strong>${w==cur?' <span class="tag">semana atual</span>':''}
+ <small>Orações em foco</small><div class="fx">${F[w].map(p=>`<span class="badge">${MOON}${p}</span>`).join('')}</div>
+ <small style="margin-top:4px">Jejuns: seg ${d(0)} e qui ${d(3)} · Al-Kahf: sex ${d(4)}</small>
+ <small>Aula de terça: <b>${L[w]}</b> · Leitura: ${rf[w]}</small></div></button>`}).join('')}</div>
+ <p class="foot">*Datas previstas do Ramadan: primeira noite em 7/2/2027, após o pôr do sol; primeiro jejum em 8/2. Dependem da confirmação lunar local.</p>`}
+function progresso(){const n=r=>Object.keys(S.c).filter(k=>S.c[k]&&r.test(k)).length,
+ done=[...Array(cur)].flatMap((_,i)=>plan(i+1)),tot=Math.round(100*done.filter(k=>S.c[k]).length/done.length),
+ tile=(v,t)=>`<div class="tile"><b>${v}</b><span>${t}</span></div>`;
+ return `<div class="card big"><div class="ring" style="--p:${tot}"><b>${tot}%</b></div><div><h2>Seu progresso</h2><div class="sub">Metas cumpridas até a semana ${cur}. Cada pequeno passo conta.</div></div></div>
+ <div class="tiles">${tile(n(/_(Fajr|Dhuhr|Asr|Maghrib|Isha)_/),'orações registradas')}${tile(n(/_jejum_/),'jejuns voluntários')}${tile(n(/_leit_/),'dias de leitura')}${tile(n(/_qiyam_/),'noites de Qiyam')}${tile(n(/_caridade/),'ações de caridade')}${tile(S.x.length,'registros extras')}</div>
+ <div class="card"><h2>Orações</h2><div class="sub">Total de marcações nas 7 semanas</div>${P.map(p=>{const v=n(new RegExp('_'+p+'_'));return `<div class="hb"><b>${p}</b><div class="bar"><div style="width:${100*v/49}%"></div></div><em>${v}/49</em></div>`}).join('')}</div>
+ <div class="card"><h2>Semana a semana</h2>${[1,2,3,4,5,6,7].map(w=>`<div class="hb"><b>Semana ${w}</b><div class="bar"><div style="width:${pct(w)}%"></div></div><em>${pct(w)}%</em></div>`).join('')}</div>
+ <p class="foot">Seus registros ficam salvos só neste aparelho.<br><a href="https://www.instagram.com/muslimah.brasil/" target="_blank" rel="noopener">@Muslimah.Brasil</a></p>`}
+const QIYAM='<details class="gl"><summary>O que é Qiyam e Tahajjud?</summary><p><b>Qiyam (Qiyam al-Layl)</b> significa “ficar de pé à noite”: é a oração voluntária feita à noite, depois do Isha e antes do Fajr. Pode ser curta, a partir de duas rak’at.</p><p><b>Tahajjud</b> é o Qiyam feito depois de dormir um pouco e se levantar durante a noite, de preferência no último terço da noite, antes do Fajr.</p></details>';
+const esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function render(){const y=scrollY;document.getElementById('app').innerHTML=view=='semana'?semana():view=='cronograma'?cronograma():progresso();
+ document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.v==view));scrollTo(0,y)}
+document.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;
+ if(t.dataset.k){S.c[t.dataset.k]=!S.c[t.dataset.k];save();render()}
+ else if(t.dataset.w){W=+t.dataset.w;view='semana';render();if(t.dataset.go)scrollTo(0,0)}
+ else if(t.dataset.v){view=t.dataset.v;render();scrollTo(0,0)}
+ else if(t.dataset.del){S.x.splice(+t.dataset.del,1);save();render()}});
+document.addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);S.x.push({w:W,dt:f.get('dt'),a:f.get('a')});save();e.target.reset();render()});
+document.addEventListener('input',e=>{if(e.target.dataset.d){S.d[e.target.dataset.d]=e.target.value;save()}if(e.target.dataset.n){S.n[e.target.dataset.n]=e.target.value;save()}});
+countdown();render();
+if('serviceWorker'in navigator&&location.protocol!='file:')navigator.serviceWorker.register('sw.js').catch(()=>{});
+</script>
+</body>
+</html>
