@@ -1,4 +1,4 @@
-const C = 'mb-ramada-v5';
+const C = 'mb-ramada-v8';
 const A = ['./', 'index.html', 'manifest.webmanifest', 'logo.png', 'icons/icon-192.png', 'icons/icon-512.png',
   'icons/apple-touch-icon.png', 'fonts/playfair.woff2', 'fonts/montserrat.woff2'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(C).then(c => c.addAll(A))); self.skipWaiting(); });
