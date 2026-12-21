@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="pt-BR">
 <head>
@@ -231,5 +232,72 @@ document.addEventListener('input',e=>{if(e.target.dataset.d){S.d[e.target.datase
 countdown();render();
 if('serviceWorker'in navigator&&location.protocol!='file:')navigator.serviceWorker.register('sw.js').catch(()=>{});
 </script>
+<!-- Analytics opcional. Nenhum registro pessoal do desafio é enviado. -->
+<style>
+#analytics-choice{max-width:532px;margin:12px auto;padding:12px 14px;background:#fff;border:1px solid #c9d1be;border-radius:14px;font:14px/1.45 system-ui,sans-serif;color:#243a2d}
+#analytics-choice button,#analytics-settings{border:1px solid #174631;border-radius:9px;padding:7px 12px;margin:6px 5px 0 0;color:#174631;background:#fff;font:inherit;cursor:pointer}
+#analytics-choice button:first-of-type{background:#174631;color:#fff}
+#analytics-settings{font:12px system-ui,sans-serif;display:block;margin:12px auto}
+</style>
+<aside id="analytics-choice" hidden aria-label="Preferências de privacidade">
+<p>Você permite o uso do Google Analytics para medir acessos ao aplicativo? Seus registros de oração, jejum e anotações não são enviados.</p>
+<button type="button" id="analytics-accept">Permitir</button>
+<button type="button" id="analytics-decline">Recusar</button>
+</aside>
+<button type="button" id="analytics-settings">Privacidade · Preferências de análise</button>
+<script>
+(() => {
+  const consentKey = 'mb-analytics-consent-v1';
+  const measurementId = 'G-J35NLFB9KL';
+  const panel = document.getElementById('analytics-choice');
+  const read = () => { try { return localStorage.getItem(consentKey); } catch { return null; } };
+  const write = value => { try { localStorage.setItem(consentKey, value); return true; } catch { return false; } };
+  let started = false;
+  function start() {
+    if (started) return;
+    started = true;
+    window['ga-disable-' + measurementId] = false;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function(){ window.dataLayer.push(arguments); };
+    gtag('js', new Date());
+    const cleanUrl = location.origin + location.pathname;
+    gtag('config', measurementId, {
+      send_page_view: false,
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false,
+      page_location: cleanUrl,
+      page_referrer: '',
+      page_title: 'Preparação para o Ramadan'
+    });
+    gtag('event', 'page_view', {
+      page_location: cleanUrl,
+      page_referrer: '',
+      page_title: 'Preparação para o Ramadan'
+    });
+    const script = document.createElement('script');
+    script.async = true;
+    script.src = 'https://www.googletagmanager.com/gtag/js?id=' + measurementId;
+    document.head.appendChild(script);
+  }
+  const choice = read();
+  panel.hidden = choice === 'yes' || choice === 'no';
+  if (choice === 'yes') start();
+  document.getElementById('analytics-accept').onclick = () => {
+    if (!write('yes')) { panel.hidden = true; return; }
+    panel.hidden = true;
+    start();
+  };
+  document.getElementById('analytics-decline').onclick = () => {
+    write('no');
+    panel.hidden = true;
+    if (started) {
+      window['ga-disable-' + measurementId] = true;
+      location.reload();
+    }
+  };
+  document.getElementById('analytics-settings').onclick = () => { panel.hidden = false; };
+})();
+</script>
 </body>
 </html>
+
