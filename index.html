@@ -1,4 +1,3 @@
-
 <!doctype html>
 <html lang="pt-BR">
 <head>
@@ -201,21 +200,21 @@ function apoie(){const heart='<svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-
  return `<div style="text-align:center;margin-top:12px"><div class="apoie-heart">${heart}</div><h2 style="font-size:19px">Apoie a Muslimah Brasil</h2></div>
  <div class="apoie-msg"><p>Este app foi criado com carinho para ajudar você na sua preparação para o Ramadan — e é <b>totalmente gratuito</b>.</p>
  <p style="margin-top:10px">Se o conteúdo tem sido útil e você quiser apoiar o projeto, cada contribuição nos ajuda a continuar oferecendo materiais gratuitos para a comunidade.</p></div>
-
+ 
  <div class="apoie-card"><div style="display:flex;align-items:center;gap:10px;margin-bottom:6px"><div class="apoie-icon" style="background:var(--b)">${yt}</div><div><b style="font-size:14px;color:var(--g)">Inscreva-se no canal</b><br><small class="sub">Acompanhe nosso conteúdo no YouTube</small></div></div>
  <a class="apoie-btn" style="background:var(--b)" href="https://www.youtube.com/@MuslimahBrasil" target="_blank" rel="noopener">↗ Abrir canal no YouTube</a></div>
-
+ 
  <div class="apoie-div">Contribua com o projeto</div>
-
+ 
  <div class="apoie-card" style="text-align:center"><div class="apoie-icon" style="background:var(--t);margin:0 auto 8px">${doc}</div>
  <b style="font-size:15px;color:var(--g)">Conheça os materiais do desafio</b>
  <p style="font-size:12.5px;color:#666;line-height:1.5;margin:4px 0 12px">Planner em PDF, wallpapers, checklist e mais — a partir de R$ 9,90</p>
  <a class="apoie-btn" style="background:var(--t)" href="https://muslimahbrasil.hotmart.host/apoie-a-muslimah-brasil-planner-preparacao-para-o-ramadan-2027-71aa984e-3783-4f3b-a0b8-70dfa8c4aff0" target="_blank" rel="noopener">↗ Ver opções de apoio</a></div>
-
+ 
  <div class="apoie-card"><div style="display:flex;align-items:center;gap:10px;margin-bottom:10px"><div class="apoie-icon" style="background:var(--g)">${pix}</div><div><b style="font-size:14px;color:var(--g)">Pix — contribuição livre</b><br><small class="sub">Qualquer valor, sem taxa. Tudo vai para o projeto.</small></div></div>
  <div class="pix-box"><small>Chave Pix (aleatória)</small><code>f3f3d42c-fe23-4866-abed-f91861b27453</code></div>
  <button class="pix-copy" id="pixCopy">Copiar chave Pix</button></div>
-
+ 
  <p style="text-align:center;font-size:11.5px;color:var(--o);line-height:1.5;margin:14px 8px">ℹ A participação no desafio e o uso deste app são gratuitos. Contribuir é uma forma simbólica de apoiar o projeto.</p>
  <p class="foot"><a href="https://www.instagram.com/muslimah.brasil/" target="_blank" rel="noopener">@Muslimah.Brasil</a></p>`}
 const esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -232,72 +231,7 @@ document.addEventListener('input',e=>{if(e.target.dataset.d){S.d[e.target.datase
 countdown();render();
 if('serviceWorker'in navigator&&location.protocol!='file:')navigator.serviceWorker.register('sw.js').catch(()=>{});
 </script>
-<!-- Analytics opcional. Nenhum registro pessoal do desafio é enviado. -->
-<style>
-#analytics-choice{max-width:532px;margin:12px auto;padding:12px 14px;background:#fff;border:1px solid #c9d1be;border-radius:14px;font:14px/1.45 system-ui,sans-serif;color:#243a2d}
-#analytics-choice button,#analytics-settings{border:1px solid #174631;border-radius:9px;padding:7px 12px;margin:6px 5px 0 0;color:#174631;background:#fff;font:inherit;cursor:pointer}
-#analytics-choice button:first-of-type{background:#174631;color:#fff}
-#analytics-settings{font:12px system-ui,sans-serif;display:block;margin:12px auto}
-</style>
-<aside id="analytics-choice" hidden aria-label="Preferências de privacidade">
-<p>Você permite o uso do Google Analytics para medir acessos ao aplicativo? Seus registros de oração, jejum e anotações não são enviados.</p>
-<button type="button" id="analytics-accept">Permitir</button>
-<button type="button" id="analytics-decline">Recusar</button>
-</aside>
-<button type="button" id="analytics-settings">Privacidade · Preferências de análise</button>
-<script>
-(() => {
-  const consentKey = 'mb-analytics-consent-v1';
-  const measurementId = 'G-J35NLFB9KL';
-  const panel = document.getElementById('analytics-choice');
-  const read = () => { try { return localStorage.getItem(consentKey); } catch { return null; } };
-  const write = value => { try { localStorage.setItem(consentKey, value); return true; } catch { return false; } };
-  let started = false;
-  function start() {
-    if (started) return;
-    started = true;
-    window['ga-disable-' + measurementId] = false;
-    window.dataLayer = window.dataLayer || [];
-    window.gtag = function(){ window.dataLayer.push(arguments); };
-    gtag('js', new Date());
-    const cleanUrl = location.origin + location.pathname;
-    gtag('config', measurementId, {
-      send_page_view: false,
-      allow_google_signals: false,
-      allow_ad_personalization_signals: false,
-      page_location: cleanUrl,
-      page_referrer: '',
-      page_title: 'Preparação para o Ramadan'
-    });
-    gtag('event', 'page_view', {
-      page_location: cleanUrl,
-      page_referrer: '',
-      page_title: 'Preparação para o Ramadan'
-    });
-    const script = document.createElement('script');
-    script.async = true;
-    script.src = 'https://www.googletagmanager.com/gtag/js?id=' + measurementId;
-    document.head.appendChild(script);
-  }
-  const choice = read();
-  panel.hidden = choice === 'yes' || choice === 'no';
-  if (choice === 'yes') start();
-  document.getElementById('analytics-accept').onclick = () => {
-    if (!write('yes')) { panel.hidden = true; return; }
-    panel.hidden = true;
-    start();
-  };
-  document.getElementById('analytics-decline').onclick = () => {
-    write('no');
-    panel.hidden = true;
-    if (started) {
-      window['ga-disable-' + measurementId] = true;
-      location.reload();
-    }
-  };
-  document.getElementById('analytics-settings').onclick = () => { panel.hidden = false; };
-})();
-</script>
+<script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6da85a86ba8940c491b6c808c8f2af9d"}'></script>
 </body>
 </html>
-
+ 
